@@ -22,9 +22,11 @@ En este item vamos a describir el proceso de verificación de resultados, en su 
 
      - Se asignaron las direcciones a través de los puertos según las VLANS configuradas en el servidor DHCP y los switches
 •¿En qué terminales se deben configurar los servicios requeridos?
+     -Se deben configurar el servidor DNS, en los switches y en el servidor DHCP 
 •¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP) y/o rutas Vestáticas?
+      -Se deben configurar en todos los routers. 
+      ![WhatsApp Image 2023-02-18 at 22 52 27](https://user-images.githubusercontent.com/78422799/219918025-bf4d4203-94b5-487b-8157-50020ec31a1d.jpeg)
 •¿Dónde se deben ubicar los ACLs?
+      -Se deben ubicar en cada uno de los switches. 
 
-
-4.
-
+4. 
