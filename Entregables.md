@@ -4,7 +4,7 @@
 
 
 
-# 2 Resultados de configuración y verificación de funcionamiento de la topología
+# 2. Resultados de configuración y verificación de funcionamiento de la topología
 
 En este item vamos a describir el proceso de verificación de resultados, en su mayoría la verificación fue exitosa a pesar de presentar problemas en el sector de color naranja, en los procesos realizados correctamente no se presenciaron ningún tipo de error y todo funciono de manera correcta. EL sistema de intranet BOG, internet y host funcionaron de manera correcta
 
