@@ -12,5 +12,19 @@ En este item vamos a describir el proceso de verificación de resultados, en su 
 
 3.
 
-¿Se requiere asignación dinámica y/o estática?¿Dónde?¿Traducción de direcciones de forma dinámica
-y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos?
+•¿Se requiere asignación dinámica y/o estática?¿Dónde?
+
+    -Se uso una IP dinamíca para los pcs 1,3 ,5 y 7. Las cuales fueron asignadAs automáticamente por el
+    servidor DHCP y los otros pcs se les asignó IP estáticamente.
+
+•¿Traducción de direcciones de forma dinámica y/o estático y/o por puertos?
+
+
+     - Se asignaron las direcciones a través de los puertos según las VLANS configuradas en el servidor DHCP y los switches
+•¿En qué terminales se deben configurar los servicios requeridos?
+•¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP) y/o rutas Vestáticas?
+•¿Dónde se deben ubicar los ACLs?
+
+
+4.
+
